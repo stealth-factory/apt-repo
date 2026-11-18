@@ -1,41 +1,41 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA256
 
-Valid-Until: Thu, 11 Feb 2027 00:47:19 GMT
+Valid-Until: Tue, 16 Feb 2027 17:17:30 GMT
 Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 13 Nov 2026 00:47:19 +0000
+Date: Wed, 18 Nov 2026 17:17:30 +0000
 Description: Stealth Factory application packages
 Label: Stealth Factory
 Origin: Stealth Factory
 Suite: stable
 MD5Sum:
- 4a2e61940bed22bf3906dc691c97c0b5            16181 main/binary-amd64/Packages
- ed548d49b47878eb0f81e2186d14c461             4382 main/binary-amd64/Packages.gz
+ 3e225b118df816733e7ec5b98b2cb134            16950 main/binary-amd64/Packages
+ 540eb609f63e8ea0fece530001e460ad             4564 main/binary-amd64/Packages.gz
 SHA1:
- c2b492847af5189f9fb142db15b5eb9e9f40882c            16181 main/binary-amd64/Packages
- d461db2765c4ab764454bb5b8a2c639daf544f51             4382 main/binary-amd64/Packages.gz
+ 3bcf93c236346b3e8662821b049dfa4e9d226d3a            16950 main/binary-amd64/Packages
+ 1933482737642d64da1238d775c5f1393c8daacd             4564 main/binary-amd64/Packages.gz
 SHA256:
- a8776237ca6901ef090db7e3f3c5ba9dcaecfdc3d3532196a324ecbfa659763b            16181 main/binary-amd64/Packages
- f6da7040de6c15896461c5325e0a9a8ecc6c4df7ed6a582c6fc2aac1e645325f             4382 main/binary-amd64/Packages.gz
+ 8414ca26f453dc2edcaf9b7eee54b82e3107d91ffe30952ef7344580a82fc585            16950 main/binary-amd64/Packages
+ caf8d8d549db4e43f3790557e82a754a8112a02f3dd1f120b046cc4257107d7c             4564 main/binary-amd64/Packages.gz
 SHA512:
- 9a3da8566630881c0b2d34442d7b61c0142586b36f512f4a4a0e301372cc640d5b8ce3c12541e8ed435a13ed38ec6f69f33d30740c3700a047c88a66c55f2537            16181 main/binary-amd64/Packages
- 9c8dc9cc5b10a1028b9a9f36015ca6744abe00d5d3f12445e4948d8ebce324e87d0b1546d83d594cef8c4903f4e4fd9f8a5eb5cbb5559b9a0da16e2c72d396be             4382 main/binary-amd64/Packages.gz
+ 01dd7336a9a47937f1728e2c23e02b6b175d3015ac80031e0be1f903bb04756539ac317a8958ce6ac8a84f2356c132c0d1a5b35433a8dcb7edf4c1b31c282fbe            16950 main/binary-amd64/Packages
+ f4efadb19f0943bde275f05abb323f451ed6da2c06c9309753402697683934ceda456cf08cc731879535673b01d1424014063f91c38ec8496468e094615f4d79             4564 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEla13di840a7M17/JKlxFrsAOc4gFAmr2XhcACgkQKlxFrsAO
-c4jseA//UUVNVfrHgOp/vYP7X6tAW4djvfAwfPAEZyqOrcgWnl5ivt+AQbe/JSZT
-nVBlllHk7tLWQjFwR9eYkkOy4WFy8gcyqLDL/9qZ58Rq0e3PeSyi2WbHSqHU+UYA
-5SrdS+wAunQj+dlBElf4DIRAmzAoXt6hOQWxROqgLhhCezCr+3CpHavsYwezAAu7
-2KgudeUrQVcx4etqhmTzWRPOcvM0+tvbxK4yYSp2QX72vs4gQll/DBgYTw9wmRGa
-RRcaT2vwmNg7AFzmsr/pLd4y4abdBGjVLGMT9JL2CdpLW7ESoMnGm3T4o2g/WLgq
-hwqZIDzq+9Mx5KpCaDuvANec1xZ6MspDMXNIl6WOABFZSISl7Fzz03IENlD3dFvy
-fmhNGEngnjig4sUV3IIXjo5R2xRv0sYjvdWDogiWoVAP8cCL1zTOnbrz7lkpdyO1
-Y/je9sRJSbSPFi+kvRCX8paWHLi1Cj6O5gmh0xYGBkxEet8WYCox8B8eWfagkcSI
-gDIN5kkbM96yQG7YfupeVa5SFm4RjTotQR0pSO1fOELxP5O9+jd7YYu1pxokzZht
-ZTQOTVY4qm3cOvLdnz1PgtMcW2ST0Kj6RqhO+Za2d1FdsZHHsL+CCdzS/U0j/1e4
-uKl4Xl/bM8zqaEunQAh4YU6LOojfIXIxt+GV5oVcz8NsqlNpyfM=
-=mQLm
+iQIzBAEBCAAdFiEEla13di840a7M17/JKlxFrsAOc4gFAmr93aoACgkQKlxFrsAO
+c4iGzw//chskDZ30dEwr02N00epXLnRxQ5o7k4mm8QnyweNm25hRCyyfBW47QDLD
+SAz1P8xXR1nYhFznkvIPJ1C8+62DZbsX0d4uQi9Pde9asqVF2iiTyz43apwif1Eq
+ROiJP6RF56KBbHhd1+y0j0Kn+z9Rcxx5yLJKVe0497HsUdxW9yNn/5COy178qFPb
+sk3XL0AhXtV8GWwgxCndlS71LDYD3sXpgqSmvB/F+I1EXo1wrinje019BahrPXao
+Ao4q9vxN/u07nleDjl2i0gUsf6uAuyesY9cbkS0a7fSfk7FeMcRsm7rN2dH6O1tz
+3lct4X8wXtX4sz7sINBguTsmhFZI/o9Bd8RiGWpzBnYJva4RFDmvLSzQSoJViZKr
+fCBNP80cjWhbWtVrXXieP9Cf27XyAliZ2JuraKBLdA0IBs8K05rv5/gM/7B+BXIW
+b4FNr5QeSFX6XDuUz9fiv7QQJTBq7pb4tVdvqAONAyo/xOQQKxFTCrRGMUOtRFzt
+zMGLmXKkLlEg8rRa7yqA3HxP6M2GR6jcjWsyY7cJB69L9Zu4Fe16OTjPb3ZgKf28
+4feeViw2Itm6nT2UCShOIvtFzdB00qZqrLcKteE6RUdWOcGwkavtF6HE/1dlZ/gq
+oyeyWEzVPnw7S5qQ5nnrhpee+1W4UYHmJ8xwnqkOj9MV6LIJg0g=
+=Em0Q
 -----END PGP SIGNATURE-----
