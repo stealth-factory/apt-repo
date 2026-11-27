@@ -1,22 +1,22 @@
-Valid-Until: Tue, 16 Feb 2027 17:17:30 GMT
+Valid-Until: Thu, 25 Feb 2027 21:12:29 GMT
 Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 18 Nov 2026 17:17:30 +0000
+Date: Fri, 27 Nov 2026 21:12:29 +0000
 Description: Stealth Factory application packages
 Label: Stealth Factory
 Origin: Stealth Factory
 Suite: stable
 MD5Sum:
- 3e225b118df816733e7ec5b98b2cb134            16950 main/binary-amd64/Packages
- 540eb609f63e8ea0fece530001e460ad             4564 main/binary-amd64/Packages.gz
+ b6fe77901563f3cabe1ad3dc32882df2            17719 main/binary-amd64/Packages
+ e2277cc5084f9cc2a40c671326dd8af4             4753 main/binary-amd64/Packages.gz
 SHA1:
- 3bcf93c236346b3e8662821b049dfa4e9d226d3a            16950 main/binary-amd64/Packages
- 1933482737642d64da1238d775c5f1393c8daacd             4564 main/binary-amd64/Packages.gz
+ 3f6c8baf9d6b788210b394f12279f8934c593a1e            17719 main/binary-amd64/Packages
+ 9ec3cf6c22a4331080a53a7dbf05b42a1683ea14             4753 main/binary-amd64/Packages.gz
 SHA256:
- 8414ca26f453dc2edcaf9b7eee54b82e3107d91ffe30952ef7344580a82fc585            16950 main/binary-amd64/Packages
- caf8d8d549db4e43f3790557e82a754a8112a02f3dd1f120b046cc4257107d7c             4564 main/binary-amd64/Packages.gz
+ e4fa543b9a62f55dda93b67a4183adf7783eed671b422e5731778d7585a3507f            17719 main/binary-amd64/Packages
+ 0ae5f68c45defc8a57a98c2be166a2055900e949fd799942fa9701d276d45eed             4753 main/binary-amd64/Packages.gz
 SHA512:
- 01dd7336a9a47937f1728e2c23e02b6b175d3015ac80031e0be1f903bb04756539ac317a8958ce6ac8a84f2356c132c0d1a5b35433a8dcb7edf4c1b31c282fbe            16950 main/binary-amd64/Packages
- f4efadb19f0943bde275f05abb323f451ed6da2c06c9309753402697683934ceda456cf08cc731879535673b01d1424014063f91c38ec8496468e094615f4d79             4564 main/binary-amd64/Packages.gz
+ 84dc3e513dc38c24a115e8ef0cba8c314b20ccc111ee52f626c1cf438ef7414072ffdb9f883e3d4d21f9e1c106324cee3baf6395d3e0d224ac3759d3303d32e7            17719 main/binary-amd64/Packages
+ 950f902d7f95d0a34fd05cff05d6283dd562931a9536d12e107949cce88a4b3c4f13f1ecc195a907e9ee7ebb3459f21603d5edb6a7c20517d250b438f66bf47f             4753 main/binary-amd64/Packages.gz
