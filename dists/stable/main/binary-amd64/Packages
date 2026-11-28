@@ -323,6 +323,25 @@ Description: terminal widgets showing real operational data
 
 Package: opscope
 Architecture: amd64
+Version: 2.17.0
+Priority: optional
+Section: utils
+Maintainer: William Li <email@wiiiimm.codes>
+Installed-Size: 51155
+Depends: libc6 (>= 2.35), libgcc-s1
+Filename: pool/main/opscope/opscope_2.17.0_amd64.deb
+Size: 8889072
+MD5sum: 7bd8938490758370f8563ebbaa31f5ed
+SHA1: 45dd0cd2df934d6c7f17d1837de6c1e3b781a87e
+SHA256: d59dc07887e6e1605fc1ccffb8e1f69ca6d942995ef7de52e8ac25169232177a
+SHA512: 2f29433de57f96f199b15d4427dd495db4d7ed85bf5f245ee5e80a6ac4e317e5560cacd5c892c38c8ed1f3192eb71ba80c276e92ac1a02d3561cff155ccfd57b
+Homepage: https://opscope.stealth-factory.co
+Description: terminal mission control for software factories
+ Seventeen widgets and their launcher, with private sibling binaries.
+ No Node or Rust runtime is required.
+
+Package: opscope
+Architecture: amd64
 Version: 2.6.0
 Priority: optional
 Section: utils
