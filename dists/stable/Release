@@ -1,9 +1,9 @@
-Valid-Until: Fri, 26 Feb 2027 09:35:00 GMT
+Valid-Until: Tue, 02 Mar 2027 09:12:59 GMT
 Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 28 Nov 2026 09:35:00 +0000
+Date: Wed, 02 Dec 2026 09:12:59 +0000
 Description: Stealth Factory application packages
 Label: Stealth Factory
 Origin: Stealth Factory
