@@ -342,6 +342,25 @@ Description: terminal mission control for software factories
 
 Package: opscope
 Architecture: amd64
+Version: 2.18.0
+Priority: optional
+Section: utils
+Maintainer: William Li <email@wiiiimm.codes>
+Installed-Size: 51451
+Depends: libc6 (>= 2.35), libgcc-s1
+Filename: pool/main/opscope/opscope_2.18.0_amd64.deb
+Size: 9334916
+MD5sum: 9acd2f24bccd508efd3caaf8ba6fd429
+SHA1: e3ea9c8a6e7f0f417a336f506b08ac8ec3beed69
+SHA256: 4dd338a52cf24a6ee3a0609a5d62a18e890befa49f6ad20b8818cdcbb5704cab
+SHA512: bb2efb0e18286d0cdcb1b243b6bfcffc94ca5b64710bda946368cf09598e132f9efa8fead165cb01727c4cb179a0b8099faea043ca1c9a180ad5f0a961055a84
+Homepage: https://opscope.stealth-factory.co
+Description: terminal mission control for software factories
+ Seventeen widgets and their launcher, with private sibling binaries.
+ No Node or Rust runtime is required.
+
+Package: opscope
+Architecture: amd64
 Version: 2.6.0
 Priority: optional
 Section: utils
